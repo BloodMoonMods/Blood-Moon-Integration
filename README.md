@@ -38,7 +38,9 @@ Works in single player
 Help, bugs and refunds
 Found a bug or need help? Open an issue on the Issues page (press New issue, say what happened, and add a screenshot if you can).
 
-Payments, receipts and refunds are handled by Polar. For a refund, open an issue here or reply to your Polar receipt email.
+Support email: forged.mountainx@gmail.com
+
+Payments, receipts and refunds are handled by Polar. For a refund, email us or reply to your Polar receipt email.
 
 Good to know
 TikTok has no official API for LIVE gifts. This app uses a widely used unofficial library, so a TikTok change can sometimes break it for a short while until an update comes out.
